@@ -20,6 +20,7 @@ const config: IDataProviderConfig = {
     primaryKeys: new Map([
         // Справочники
         ['clients', ['client_id']],
+        ['client_phones', ['phone_id']],
         ['materials', ['material_id']],
         ['material_types', ['material_type_id']],
         ['milling_types', ['milling_type_id']],

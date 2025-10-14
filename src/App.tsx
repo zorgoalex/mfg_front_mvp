@@ -27,6 +27,8 @@ const App = () => {
                 create={ClientCreate}
                 show={ClientShow}
             />
+            {/* Client phones - helper resource for ReferenceManyField */}
+            <Resource name="client_phones" />
             <Resource
                 name="materials"
                 list={MaterialList}
