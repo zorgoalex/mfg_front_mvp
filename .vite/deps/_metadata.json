@@ -1,0 +1,52 @@
+{
+  "hash": "6315630d",
+  "configHash": "d643e5a4",
+  "lockfileHash": "3d2a8298",
+  "browserHash": "e8bd80cd",
+  "optimized": {
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "906513d9",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "be0f6714",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "67a09d53",
+      "needsInterop": true
+    },
+    "react-admin": {
+      "src": "../../node_modules/react-admin/dist/esm/index.js",
+      "file": "react-admin.js",
+      "fileHash": "11486f0d",
+      "needsInterop": false
+    },
+    "@raphiniert/ra-data-postgrest": {
+      "src": "../../node_modules/@raphiniert/ra-data-postgrest/esm/index.js",
+      "file": "@raphiniert_ra-data-postgrest.js",
+      "fileHash": "30e1b188",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-JF7IVAG4": {
+      "file": "chunk-JF7IVAG4.js"
+    },
+    "chunk-4BPZ7PBZ": {
+      "file": "chunk-4BPZ7PBZ.js"
+    },
+    "chunk-UUPU3IAB": {
+      "file": "chunk-UUPU3IAB.js"
+    },
+    "chunk-G3PMV62Z": {
+      "file": "chunk-G3PMV62Z.js"
+    }
+  }
+}

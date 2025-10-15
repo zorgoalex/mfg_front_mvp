@@ -18,7 +18,7 @@ export const MaterialShow = () => (
                 <TextField source="vendor_name" />
             </ReferenceField>
             <ReferenceField source="default_supplier_id" reference="suppliers" label="Default Supplier">
-                <TextField source="supplier_name" />
+                <TextField source="name" />
             </ReferenceField>
             <TextField source="description" label="Description" />
             <TextField source="ref_key_1c" label="1C Reference Key" />

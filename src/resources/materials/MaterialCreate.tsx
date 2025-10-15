@@ -42,7 +42,7 @@ export const MaterialCreate = () => (
                 reference="suppliers"
                 label="Default Supplier"
             >
-                <SelectInput name="default_supplier_id" optionText="supplier_name" />
+                <SelectInput name="default_supplier_id" optionText="name" />
             </ReferenceInput>
             <TextInput
                 source="description"
